@@ -1,0 +1,114 @@
+/* Torrent Player Styles */
+
+/* Player container */
+.player-container {
+    background-color: #000000;
+    min-height: 400px;
+}
+
+.player-container label {
+    color: white;
+}
+
+.player-container .title-1 {
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+    margin-bottom: 12px;
+}
+
+.player-container .body {
+    color: #dddddd;
+    font-size: 14px;
+}
+
+/* Dim label for status messages */
+.dim-label {
+    color: #888888;
+    background-color: transparent;
+}
+
+/* File list styling */
+.navigation-sidebar row {
+    padding: 4px 8px;
+    border-radius: 6px;
+    margin: 2px 4px;
+}
+
+.navigation-sidebar row:selected {
+    background-color: @accent_bg_color;
+}
+
+.navigation-sidebar row:hover:not(:selected) {
+    background-color: alpha(@accent_bg_color, 0.1);
+}
+
+/* Heading style */
+.heading {
+    font-weight: bold;
+}
+
+/* Caption style */
+.caption {
+    font-size: 0.9em;
+}
+
+/* Progress bar */
+progressbar {
+    min-height: 8px;
+}
+
+progressbar trough {
+    min-height: 8px;
+    border-radius: 4px;
+}
+
+progressbar progress {
+    min-height: 8px;
+    border-radius: 4px;
+    background-color: @accent_bg_color;
+}
+
+/* Status bar */
+.status-bar {
+    background-color: @headerbar_bg_color;
+    padding: 6px 12px;
+}
+
+/* Chromecast control buttons */
+.player-container button {
+    min-width: 80px;
+    min-height: 36px;
+    padding: 8px 16px;
+    margin: 4px;
+    background-color: #2d2d2d;
+    color: white;
+    border: 1px solid #444444;
+    border-radius: 6px;
+}
+
+.player-container button:hover {
+    background-color: #3d3d3d;
+    border-color: #555555;
+}
+
+.player-container button:active {
+    background-color: #1d1d1d;
+}
+
+.player-container scale trough {
+    background-color: #2d2d2d;
+    border-radius: 4px;
+}
+
+.player-container scale highlight {
+    background-color: @accent_bg_color;
+    border-radius: 4px;
+}
+
+.player-container .title-2 {
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    margin-bottom: 16px;
+}

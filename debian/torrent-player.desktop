@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Torrent Player
+Comment=Stream video from torrents without full download
+Exec=torrent-player %U
+Icon=torrent-player
+Terminal=false
+Type=Application
+Categories=AudioVideo;Video;Player;
+MimeType=application/x-bittorrent;x-scheme-handler/magnet;
+Keywords=torrent;stream;video;magnet;

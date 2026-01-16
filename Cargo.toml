@@ -1,0 +1,77 @@
+[package]
+name = "torrent-player"
+version = "0.1.0"
+edition = "2021"
+description = "Stream video from torrents without full download"
+authors = ["User"]
+license = "MIT"
+
+[dependencies]
+# GTK4 for GUI
+gtk4 = { version = "0.7.3", features = ["v4_12"] }
+glib = "0.18"
+gdk4-x11 = { version = "0.7", optional = true }
+gdk-pixbuf = "0.18" # Needed for image handling
+
+# Async runtime
+tokio = { version = "1", features = ["full"] }
+
+# Torrent library with streaming support  
+librqbit = "8.1.1" # Updated as requested
+librqbit-dht = "5.3.1"
+librqbit-core = "5.0.0"
+
+# Error handling
+anyhow = "1"
+thiserror = "2"
+
+# Logging
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+# Async channels for GTK communication
+async-channel = "2"
+
+# URL handling
+url = "2"
+
+# Temp directory for downloads
+tempfile = "3"
+
+# HTTP server for streaming
+axum = "0.8"
+tokio-util = { version = "0.7", features = ["io"] }
+tokio-stream = "0.1"
+bytes = "1"
+http-body-util = "0.1"
+
+# Metadata
+reqwest = { version = "0.12", features = ["blocking", "json"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+regex = "1.10"
+urlencoding = "2"
+
+# Chromecast support
+rust_cast = "0.21"
+mdns-sd = "0.13"
+local-ip-address = "0.6"
+native-tls = "0.2"
+dirs = "5"
+
+[features]
+default = ["x11-embed"]
+x11-embed = ["dep:gdk4-x11"]
+
+[package.metadata.deb]
+maintainer = "User"
+copyright = "2024, User"
+extended-description = "A torrent-based video player that streams content without requiring full downloads. Supports magnet links and .torrent files."
+depends = "$auto, mpv, libgtk-4-1, ffmpeg"
+section = "video"
+priority = "optional"
+assets = [
+    ["target/release/torrent-player", "usr/bin/", "755"],
+    ["assets/icons/torrent-player.svg", "usr/share/icons/hicolor/scalable/apps/", "644"],
+    ["debian/torrent-player.desktop", "usr/share/applications/", "644"]
+]
