@@ -204,7 +204,7 @@ impl TorrentPlayerWindow {
         // Create window
         let window = ApplicationWindow::builder()
             .application(app)
-            .title("Torrent Player")
+            .title("TT Player")
             .default_width(1200)
             .default_height(700)
             .child(&main_box)

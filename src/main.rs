@@ -22,7 +22,7 @@ fn main() {
             .add_directive("librqbit=info".parse().unwrap()))
         .init();
 
-    tracing::info!("Starting Torrent Player");
+    tracing::info!("Starting TT Player");
 
     // Run the GTK application
     let app = app::TorrentPlayerApp::new();

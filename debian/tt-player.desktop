@@ -1,8 +1,8 @@
 [Desktop Entry]
-Name=Torrent Player
+Name=TT Player
 Comment=Stream video from torrents without full download
-Exec=torrent-player %U
-Icon=torrent-player
+Exec=tt-player %U
+Icon=tt-player
 Terminal=false
 Type=Application
 Categories=AudioVideo;Video;Player;

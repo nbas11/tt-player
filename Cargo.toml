@@ -1,5 +1,5 @@
 [package]
-name = "torrent-player"
+name = "tt-player"
 version = "0.1.0"
 edition = "2021"
 description = "Stream video from torrents without full download"
@@ -71,7 +71,7 @@ depends = "$auto, mpv, libgtk-4-1, ffmpeg"
 section = "video"
 priority = "optional"
 assets = [
-    ["target/release/torrent-player", "usr/bin/", "755"],
-    ["assets/icons/torrent-player.svg", "usr/share/icons/hicolor/scalable/apps/", "644"],
-    ["debian/torrent-player.desktop", "usr/share/applications/", "644"]
+    ["target/release/tt-player", "usr/bin/", "755"],
+    ["assets/icons/tt-player.png", "usr/share/icons/hicolor/256x256/apps/", "644"],
+    ["debian/tt-player.desktop", "usr/share/applications/", "644"]
 ]
